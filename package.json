@@ -1,0 +1,25 @@
+{
+  "name": "evocore-evaluation-1-working",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:server": "node --test server/auth.test.js server/api.test.js server/roadmaps.test.js server/chat.test.js server/roadmapGenerator.test.js server/quizzes.test.js server/studyNotes.test.js"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.13.0",
+    "@vitejs/plugin-react": "latest",
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "lucide-react": "^1.92.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-redux": "^9.3.0",
+    "react-router-dom": "^7.18.4",
+    "vite": "latest"
+  }
+}
